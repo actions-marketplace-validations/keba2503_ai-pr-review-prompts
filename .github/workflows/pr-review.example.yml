@@ -1,0 +1,19 @@
+name: AI PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: keba2503/ai-pr-review-prompts@v2
+        with:
+          provider: "anthropic"
+          api-key: ${{ secrets.ANTHROPIC_API_KEY }}
+          review-type: "full"

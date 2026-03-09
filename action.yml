@@ -1,0 +1,38 @@
+name: "AI PR Review Prompts"
+description: "Automated AI-powered pull request reviews using battle-tested prompts"
+author: "Karen Borrero"
+
+branding:
+  icon: "eye"
+  color: "purple"
+
+inputs:
+  github-token:
+    description: "GitHub token for posting review comments"
+    required: false
+    default: ${{ github.token }}
+  provider:
+    description: "AI provider: anthropic, openai, or google"
+    required: true
+  api-key:
+    description: "API key for the selected AI provider"
+    required: true
+  model:
+    description: "Model to use (defaults: claude-sonnet-4-20250514, gpt-4o, gemini-2.0-flash)"
+    required: false
+  review-type:
+    description: "Review type: full, frontend, backend, security, performance, typescript, python, go, rust, architecture, testing, accessibility"
+    required: false
+    default: "full"
+  max-diff-size:
+    description: "Maximum diff size in characters before truncation"
+    required: false
+    default: "60000"
+  post-as:
+    description: "How to post results: comment (PR comment) or review (GitHub review)"
+    required: false
+    default: "comment"
+
+runs:
+  using: "node20"
+  main: "dist/index.js"
