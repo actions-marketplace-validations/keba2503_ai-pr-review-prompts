@@ -1,5 +1,7 @@
 # ai-pr-review-prompts
 
+**[Español](README.es.md)** | English
+
 Copy-paste prompts for AI-powered pull request reviews. No setup, no dependencies, no config. Just grab a prompt, paste it with your diff, and get actionable feedback in seconds.
 
 Works with **Cursor**, **Claude Code**, **GitHub Copilot**, **ChatGPT**, or any AI assistant that accepts text input.
@@ -123,3 +125,7 @@ New prompts welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the template and
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Created by [Karen Borrero](https://karenborrero.dev) · [@karenborrerodev](https://x.com/karenborrerodev)
